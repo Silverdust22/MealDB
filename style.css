@@ -96,6 +96,10 @@ html {
   padding: 1em;
 }
 
+#results-container:empty {
+  display:none;
+}
+
 #results-container div img,
 #favourites-container div img {
   display: block;

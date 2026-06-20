@@ -65,7 +65,7 @@ const displayResults = (meals) => {
 const searchMealByName = async (mealName) => {
   try {
     const response = await fetch(
-      `https://themealdb.com/api/json/v1/1/search.php?s=${mealName}`,
+      `https://themealdb.com/api/json/v1/1/search.php?s=${mealName}`
     );
 
     if (!response.ok) {
